@@ -32,9 +32,9 @@ I build ML projects that solve real problems, and web apps people can actually u
 
 ## 📫 Let's connect
 
-- 🌐 Portfolio: [your-site-link]
-- 💼 LinkedIn: [your-linkedin-link]
-- ✉️ Email: your.email@example.com
+- 🌐 Portfolio: https://dev-maegor.github.io/Portfolio/
+- 💼 LinkedIn: https://www.linkedin.com/in/dishubh/
+- ✉️ Email: your.dishubh@singhyt@gmail.com
 
 <div align="center">
 
