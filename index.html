@@ -3,128 +3,477 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dishubh Singh | ML & Web Developer</title>
-<meta name="description" content="Student building machine learning projects and web apps. Train ETA prediction, plant identification from leaf images, and more.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Dishubh Singh | Machine Learning and Web Developer</title>
+<meta name="description" content="Computer Science student at Bennett University building machine learning, computer vision and NLP projects.">
+<meta property="og:title" content="Dishubh Singh | ML and Web Developer">
+<meta property="og:description" content="Computer vision, NLP and applied machine learning projects.">
+<link rel="icon" type="image/svg+xml" href="logo.svg?v=2">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1626;--panel:#10213a;--line:#25395a;--text:#e9eef6;--mute:#9fb0c8;--amber:#ffb000;--green:#4be08a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
-a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-.wrap{max-width:980px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
-header.top{padding:28px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.logo{font-family:"Bricolage Grotesque";font-weight:800;text-decoration:none}
-nav a{margin-left:20px;text-decoration:none;color:var(--mute)}nav a:hover{color:var(--amber)}
-.hero{padding:56px 0 40px}
-.hero h1{font-size:clamp(44px,8vw,92px);font-weight:800;letter-spacing:-.03em}
-.hero h1 span{color:var(--amber)}
-.hero p{max-width:60ch;color:var(--mute);font-size:20px;margin:22px 0 28px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{padding:12px 22px;border-radius:6px;border:1px solid var(--line);text-decoration:none;font-weight:500;background:none;color:var(--text);font:inherit;font-weight:500;cursor:pointer}
-.btn.primary{background:var(--amber);color:#1a1200;border-color:var(--amber)}
-.btn:hover{border-color:var(--amber)}
-section{padding:48px 0}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
-.sub{color:var(--mute);margin:0 0 28px}
-.board{background:#070f1c;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.board .head,.board .row{display:grid;grid-template-columns:1.2fr 2.4fr 1.2fr 110px;gap:16px;padding:16px 22px;align-items:center}
-.board .head{background:var(--panel);font:500 13px "IBM Plex Mono",monospace;color:var(--amber);letter-spacing:.06em}
-.board .row{border-top:1px solid var(--line);text-decoration:none;transition:background .2s}
-.board .row:hover{background:#0e2038}
-.row h3{font-size:20px}.row p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
-.tag{font:500 13px "IBM Plex Mono",monospace;color:var(--text)}
-.st{font:500 13px "IBM Plex Mono",monospace;color:var(--green);display:flex;align-items:center;gap:8px}
-.st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
-.st.fork{color:var(--amber)}.st.fork::before{background:var(--amber)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
-.skills h3{font-size:19px;margin-bottom:10px;color:var(--amber)}
-.skills ul{list-style:none;margin:0;padding:0;color:var(--mute)}
-.skills li{padding:6px 0;border-bottom:1px solid var(--line)}
-.tl{border-left:2px solid var(--line);padding-left:22px}
-.tl h3{font-size:20px}.tl p{margin:4px 0 0;color:var(--mute)}
-footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--mute);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{color:var(--text)}
-@media(max-width:760px){.board .head{display:none}.board .row{grid-template-columns:1fr;gap:6px}nav a{margin:0 16px 0 0}}
-@media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
-@media print{body{background:#fff;color:#111;font-size:12px}.top nav,.btns,footer a{display:none}.board,.board .head{background:#fff;border-color:#bbb}.hero h1,h3{color:#111}.hero p,.row p,.sub,.skills ul{color:#333}.hero h1 span,.skills h3,.head{color:#8a5a00}section{padding:16px 0}}
+:root{--bg:#090a1f;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--text:#f1f2ff;--mute:#a9adcf;
+--pink:#ff4ecd;--violet:#8b5cf6;--cyan:#22d3ee;--lime:#a3e635;--amber:#fbbf24;--coral:#fb7185}
+html.light{--bg:#f7f6ff;--card:rgba(255,255,255,.8);--line:rgba(40,30,90,.13);--text:#17143a;--mute:#575478}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.12}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.blob{position:fixed;width:46vmax;height:46vmax;border-radius:50%;filter:blur(90px);opacity:.28;z-index:-2;animation:drift 18s ease-in-out infinite alternate}
+.b1{background:var(--violet);top:-15vmax;left:-10vmax}
+.b2{background:var(--pink);bottom:-18vmax;right:-10vmax;animation-delay:-6s}
+.b3{background:var(--cyan);top:35%;left:55%;width:30vmax;height:30vmax;animation-delay:-11s}
+@keyframes drift{to{transform:translate(9vw,7vh) scale(1.18)}}
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:0 0;transform:scaleX(0);z-index:20;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink),var(--amber))}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{display:inline-flex;align-items:center;gap:9px;font:700 20px "Space Grotesk",sans-serif}
+.logo-name{white-space:nowrap}
+.links{display:flex;gap:4px;align-items:center}
+.links a{padding:7px 13px;border-radius:99px;color:var(--mute);font-weight:500;transition:.25s}
+.links a:hover,.links a.on{color:var(--text);background:var(--card)}
+.icon{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:99px;width:40px;height:40px;cursor:pointer;font-size:17px}
+#menu{display:none}
+.grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink),var(--amber),var(--cyan));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
+@keyframes flow{to{background-position:300% 0}}
+.hero{min-height:calc(100vh - 66px);display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:60px}
+.pill{display:inline-flex;gap:9px;align-items:center;padding:6px 15px;border:1px solid var(--line);background:var(--card);border-radius:99px;font-size:14px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--lime);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(163,230,53,.7)}100%{box-shadow:0 0 0 11px rgba(163,230,53,0)}}
+h1{font-size:clamp(46px,8.4vw,94px);letter-spacing:-.035em;margin:20px 0 10px}
+.type{font:500 clamp(16px,2.6vw,23px) "JetBrains Mono",monospace;min-height:1.7em;color:var(--cyan)}
+.type::after{content:"▍";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--mute);max-width:56ch;font-size:18px;margin:16px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 22px;border-radius:14px;font-weight:600;border:1px solid var(--line);background:var(--card);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(139,92,246,.35)}
+.btn.main{border:0;color:#fff;background:linear-gradient(120deg,var(--violet),var(--pink))}
+.orbit{position:relative;width:min(380px,82vw);aspect-ratio:1;margin:auto}
+.ring{position:absolute;inset:0;border:1.5px dashed var(--line);border-radius:50%;animation:spin 30s linear infinite}
+.ring.r2{inset:12%;animation-duration:22s;animation-direction:reverse}
+.chip{position:absolute;left:50%;top:0;translate:-50% -50%;font:500 13px "JetBrains Mono",monospace;padding:6px 12px;border-radius:99px;color:#0b0b20;background:var(--c);white-space:nowrap;animation:spin 30s linear infinite reverse}
+.r2 .chip{animation:spin 22s linear infinite}
+.chip.s{top:100%}.chip.e{left:100%;top:50%}.chip.w{left:0;top:50%}
+@keyframes spin{to{rotate:360deg}}
+.avatar{position:absolute;inset:25%;border-radius:50%;padding:5px;background:conic-gradient(var(--cyan),var(--violet),var(--pink),var(--amber),var(--cyan));animation:float 6s ease-in-out infinite}
+.avatar>div{width:100%;height:100%;border-radius:50%;background:var(--bg);display:grid;place-items:center;overflow:hidden;font:700 52px "Space Grotesk",sans-serif;position:relative}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@keyframes float{50%{transform:translateY(-14px)}}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:var(--card);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee div{display:flex;width:max-content;animation:slide 36s linear infinite}
+.marquee span{font:500 16px "Space Grotesk",sans-serif;padding:0 22px;white-space:nowrap}
+.marquee span::before{content:"✦ ";color:var(--pink)}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:90px 0 10px}
+h2{font-size:clamp(32px,5vw,50px);letter-spacing:-.02em}
+.sub{color:var(--mute);margin:10px 0 34px;max-width:62ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(10px)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:start}
+.about p{margin-bottom:14px;font-size:17px}
+pre{font:500 13.5px/1.8 "JetBrains Mono",monospace;padding:22px;overflow-x:auto;background:#0d0f2b;color:#dfe2ff}
+pre i{font-style:normal;color:#ff7ed9}pre u{text-decoration:none;color:#a3e635}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filters button{font:600 14px Inter,sans-serif;padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;transition:.25s}
+.filters button[aria-pressed=true]{background:linear-gradient(120deg,var(--violet),var(--pink));color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.proj{overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .2s,border-color .3s,box-shadow .3s;animation:pop .5s ease both}
+.proj:hover{border-color:var(--c);box-shadow:0 18px 44px color-mix(in srgb,var(--c) 28%,transparent)}
+.proj[hidden]{display:none}
+@keyframes pop{from{opacity:0;scale:.94}}
+.art{height:150px;background:#0d0f2b;position:relative;overflow:hidden;border-bottom:3px solid var(--c)}
+.art svg{width:100%;height:100%}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:11px;flex:1}
+.body h3{font-size:22px}
+.body p{color:var(--mute);font-size:14.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:500 11.5px "JetBrains Mono",monospace;padding:3px 9px;border-radius:7px;background:color-mix(in srgb,var(--c) 18%,transparent)}
+.go{margin-top:auto;display:flex;gap:18px;font-weight:600;font-size:14px;padding-top:6px}
+.go a{border-bottom:2px solid var(--c)}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.dash{stroke-dasharray:7 9;animation:march 1.4s linear infinite}
+@keyframes march{to{stroke-dashoffset:-32}}
+.train{animation:ride 6s ease-in-out infinite alternate}
+@keyframes ride{to{transform:translateX(236px)}}
+.scan{animation:scan 3s ease-in-out infinite alternate}
+@keyframes scan{to{transform:translateY(100px)}}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 3s ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleX(.3)}}
+.wip{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px}
+.wip .card{padding:22px;border-style:dashed}
+.load{height:8px;border-radius:9px;margin-top:14px;background:linear-gradient(90deg,var(--violet),var(--pink),var(--violet));background-size:200% 100%;animation:flow2 2s linear infinite}
+@keyframes flow2{to{background-position:-200% 0}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.skill{padding:24px;border-top:4px solid var(--c)}
+.skill h3{margin-bottom:14px;font-size:20px}
+.skill .tags span{font-size:12.5px;padding:6px 11px;transition:transform .2s}
+.skill .tags span:hover{transform:translateY(-3px) rotate(-2deg)}
+.timeline{position:relative;padding-left:44px;margin-top:28px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;border-radius:3px;background:linear-gradient(var(--cyan),var(--violet),var(--pink))}
+.item{position:relative;padding:16px 20px;margin-bottom:14px}
+.item h3{font-size:20px;margin:4px 0 6px}
+.item p{font-size:15px;line-height:1.55}
+.item::before{content:"";position:absolute;left:-40px;top:50%;width:13px;height:13px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 6px color-mix(in srgb,var(--pink) 22%,transparent);transform:translateY(-50%)}
+.item small{font:600 14px "JetBrains Mono",monospace;color:var(--cyan)}
+.item p{color:var(--mute)}
+.cert-wrap{margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(135deg,color-mix(in srgb,var(--violet) 12%,transparent),color-mix(in srgb,var(--pink) 8%,transparent));box-shadow:0 22px 60px rgba(139,92,246,.12)}
+.cert-title{margin:0 0 20px;font-size:30px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.cert{padding:24px;min-height:120px;display:flex;flex-direction:column;justify-content:center;transition:transform .3s,border-color .3s,box-shadow .3s}
+.cert:nth-child(odd){border-color:color-mix(in srgb,var(--c) 55%,var(--line))}
+.cert:nth-child(even){background:color-mix(in srgb,var(--c) 8%,var(--card))}
+.cert:hover{transform:translateY(-7px) rotate(-1deg)}
+.cert b{display:block;font:700 13px "JetBrains Mono",monospace;color:var(--c);margin-bottom:8px}
+.contact{text-align:center;padding:38px 24px;margin:64px 0 28px;position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--violet) 35%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--cyan) 7%,var(--card)),color-mix(in srgb,var(--pink) 8%,var(--card)))}
+.contact::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-100px;top:-130px;background:var(--pink);filter:blur(80px);opacity:.16}
+.contact h2{position:relative;font-size:clamp(30px,4.5vw,42px)}
+.contact .sub{position:relative}
+.contact .btns{justify-content:center;margin-top:18px;position:relative}
+.contact-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:138px;padding:10px 14px}
+.contact-action svg{width:18px;height:18px;flex:none}
+.contact-action.primary{color:#fff}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+#glow{position:fixed;width:360px;height:360px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%);translate:-50% -50%;left:-400px;top:-400px}
+@media(max-width:860px){
+.hero,.about{grid-template-columns:1fr}.about>*{min-width:0}.hero{text-align:left}.orbit{width:min(300px,64vw);margin:30px auto}
+#menu{display:inline-block}
+.links a{display:none}
+nav.open .links{position:absolute;top:66px;left:0;right:0;flex-direction:column;padding:14px;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.open .links a{display:block}
+.grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top">
-  <a class="logo" href="#">Dishubh Singh</a>
-  <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<script>document.documentElement.classList.add('js')</script>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<canvas id="net" aria-hidden="true"></canvas><div id="glow"></div><div id="bar"></div>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top" aria-label="Dishubh Singh - portfolio home"><span class="logo-name">Dishubh<span class="grad">.dev</span></span></a>
+  <div class="links">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </div>
+  <div><button class="icon" id="theme" aria-label="Switch light and dark theme">◐</button> <button class="icon" id="menu" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</div></nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <span class="pill"><span class="dot"></span> Open to ML internships and collaborations</span>
+    <h1>Hi, I'm<br><span class="grad">Dishubh Singh</span></h1>
+    <div class="type" id="type">Machine learning developer</div>
+    <p class="lead">I build applied machine learning systems: live crowd and weapon detection, train delay prediction, document Q&A and plant recognition, from model training through end-to-end deployment.</p>
+    <div class="btns">
+      <a class="btn main" href="#projects">See my work</a>
+      <a class="btn" href="https://github.com/dev-maegor/dev-maegor/blob/main/Dishubh_Singh_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" href="https://github.com/dev-maegor" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/dishubh/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="orbit" aria-hidden="true">
+    <div class="ring">
+      <span class="chip" style="--c:#22d3ee">Python</span><span class="chip s" style="--c:#fbbf24">PyTorch</span>
+      <span class="chip e" style="--c:#a3e635">YOLOv8</span><span class="chip w" style="--c:#ff8bd9">JavaScript</span>
+    </div>
+    <div class="ring r2">
+      <span class="chip" style="--c:#c4b5fd">RAG</span><span class="chip s" style="--c:#fda4af">NLP</span>
+    </div>
+    <div class="avatar"><div>DS<img src="https://github.com/dev-maegor.png?size=400" alt="" onerror="this.remove()"></div></div>
+  </div>
 </header>
 
-<main>
-<div class="hero">
-  <h1>Dishubh Singh<br><span>builds ML and web projects.</span></h1>
-  <p>Student developer working on machine learning and the web: predicting train arrival times, identifying plants from leaf images, and shipping responsive sites for real businesses.</p>
-  <div class="btns">
-    <a class="btn primary" href="#projects">See my projects</a>
-    <a class="btn" href="https://github.com/Maegortargaryn">GitHub profile</a>
-    <button class="btn" onclick="window.print()">Save as PDF</button>
+<div class="marquee" aria-hidden="true"><div id="marq"></div></div>
+
+<main class="wrap">
+<section id="about">
+  <h2 class="rv">About <span class="grad">me</span></h2>
+  <p class="sub rv">Computer Science undergraduate in Greater Noida, working across machine learning and the web.</p>
+  <div class="about">
+    <div class="rv">
+      <p>My focus is machine learning and data analysis. Right now I'm working on Retrieval-Augmented Generation and end-to-end machine learning pipelines, alongside NLP and MLOps.</p>
+      <p>I like taking projects past the notebook: into a dashboard or an app people can actually use. I care about model correctness, data quality and edge cases.</p>
+    </div>
+    <pre class="card rv"><i>class</i> Dishubh:
+    role    = <u>"CSE student"</u>
+    based   = <u>"Greater Noida, India"</u>
+    focus   = [<u>"NLP"</u>, <u>"RAG"</u>, <u>"MLOps"</u>]
+    builds  = [<u>"ML models"</u>,
+               <u>"web apps"</u>,
+               <u>"dashboards"</u>]</pre>
   </div>
-</div>
+</section>
 
 <section id="projects">
-  <h2>Projects</h2>
-  <p class="sub">Selected work from my GitHub, listed like a timetable. Select a row to open the repository.</p>
-  <div class="board" role="list">
-    <div class="head" aria-hidden="true"><span>PROJECT</span><span>WHAT IT DOES</span><span>BUILT WITH</span><span>STATUS</span></div>
-    <a class="row" role="listitem" href="https://github.com/Maegortargaryn/Dynamic-eta-prediction-for-Trains">
-      <h3>Train ETA Prediction</h3>
-      <p>Predicts train arrival times from historical station data and delay patterns, with a live dashboard showing schedule, predicted delay and ETA for each station.</p>
-      <span class="tag">CatBoost, Python, JavaScript</span><span class="st">Live</span></a>
-    <a class="row" role="listitem" href="https://github.com/Maegortargaryn/dynamic-railway-eta">
-      <h3>Dynamic Railway ETA</h3>
-      <p>ETA forecasting and delay propagation engine for coaching trains, built for the SIH26028 problem statement.</p>
-      <span class="tag">Python</span><span class="st fork">Team fork</span></a>
-    <a class="row" role="listitem" href="https://github.com/Maegortargaryn/LeafLens">
-      <h3>LeafLens</h3>
-      <p>Identifies Indian plants and trees from a leaf photo using shape and texture, then shows useful details about the species.</p>
-      <span class="tag">Machine learning, Jupyter</span><span class="st">Built</span></a>
-    <a class="row" role="listitem" href="https://github.com/Maegortargaryn/Personal-Website">
-      <h3>Dairy Website</h3>
-      <p>Responsive bilingual website for Sardar Vallabh Bhai Patel Dairy, with a dark-mode interface and direct WhatsApp ordering.</p>
-      <span class="tag">React, Vite, JavaScript</span><span class="st">Built</span></a>
-    <a class="row" role="listitem" href="https://github.com/Maegortargaryn/Amazon-ML-Hackathon">
-      <h3>Amazon ML Hackathon</h3>
-      <p>End-to-end machine learning pipeline with automated preprocessing, configurable model training and simple deployment.</p>
-      <span class="tag">Python</span><span class="st">Built</span></a>
-    <a class="row" role="listitem" href="https://github.com/Maegortargaryn/Neon_Aurora_Edge_Theme">
-      <h3>Neon Aurora Edge Theme</h3>
-      <p>True-black OLED theme for Microsoft Edge with a neon aurora New Tab, a highlighted open tab and neon address bar text.</p>
-      <span class="tag">Browser theme</span><span class="st">Released</span></a>
+  <h2 class="rv">My <span class="grad">projects</span></h2>
+  <p class="sub rv">Machine learning, NLP, computer vision, MLOps and computer science work.</p>
+  <div class="filters rv" id="filters">
+    <button data-f="all" aria-pressed="true">All</button>
+    <button data-f="ml" aria-pressed="false">Machine learning</button>
+    <button data-f="vision" aria-pressed="false">Computer vision</button>
+  </div>
+  <div class="grid">
+
+    <article class="card proj" data-t="ml vision" style="--c:var(--coral)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><radialGradient id="h"><stop stop-color="#fde047"/><stop offset=".45" stop-color="#f43f5e" stop-opacity=".8"/><stop offset="1" stop-color="#f43f5e" stop-opacity="0"/></radialGradient></defs>
+        <circle class="pulse" cx="90" cy="80" r="60" fill="url(#h)"/><circle class="pulse" style="animation-delay:-1.2s" cx="240" cy="70" r="48" fill="url(#h)"/>
+        <g fill="none" stroke="#a3e635" stroke-width="2"><rect class="dash" x="60" y="40" width="34" height="76"/><rect class="dash" x="112" y="52" width="30" height="68"/><rect class="dash" x="222" y="36" width="32" height="74"/></g>
+      </svg></div>
+      <div class="body"><h3>CrowdSense AI</h3>
+        <p>Real-time crowd monitor that counts people, draws a fading density heatmap and charts the live count, all on your own machine. A custom-trained YOLO detector adds pistol and knife alerts (about 0.86 mAP@0.5 across its six classes).</p>
+        <div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Python</span></div>
+        <div class="go"><a href="https://github.com/dev-maegor/Crowdsense-Ai" target="_blank" rel="noopener">Code ↗</a></div></div>
+    </article>
+
+    <article class="card proj" data-t="ml" style="--c:var(--amber)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M20 100H320" stroke="#4b4f80" stroke-width="5"/><path class="dash" d="M20 100H320" stroke="#fbbf24" stroke-width="2"/>
+        <g fill="#0d0f2b" stroke="#fbbf24" stroke-width="3"><circle cx="45" cy="100" r="7"/><circle cx="128" cy="100" r="7"/><circle cx="212" cy="100" r="7"/><circle cx="295" cy="100" r="7"/></g>
+        <g class="train"><rect x="25" y="66" width="56" height="24" rx="8" fill="#22d3ee"/><path d="M33 72h10v9H33zM48 72h10v9H48zM63 72h10v9H63z" fill="#0d0f2b"/></g>
+        <text x="20" y="34" fill="#dfe2ff" font-family="monospace" font-size="13">ETA = scheduled + predicted delay</text>
+      </svg></div>
+      <div class="body"><h3>Train ETA Prediction</h3>
+        <p>Predicts delay station by station from historical schedule data using station, route and time features. Includes LSTM and GRU comparisons and a dashboard deployed with GitHub Actions.</p>
+        <div class="tags"><span>CatBoost</span><span>LSTM / GRU</span><span>JavaScript</span></div>
+        <div class="go"><a href="https://dev-maegor.github.io/Dynamic-eta-prediction-for-Trains/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/dev-maegor/Dynamic-eta-prediction-for-Trains" target="_blank" rel="noopener">Code ↗</a></div></div>
+    </article>
+
+    <article class="card proj" data-t="ml vision" style="--c:var(--violet)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="24" y="24" width="102" height="102" rx="12" fill="#2a2d5c"/><circle cx="56" cy="56" r="12" fill="#fbbf24"/><path d="M34 112l32-34 20 20 14-12 18 26z" fill="#ff4ecd"/>
+        <g font-family="monospace" font-size="12" fill="#dfe2ff"><text x="152" y="46">negative</text><text x="152" y="80">neutral</text><text x="152" y="114">positive</text></g>
+        <rect class="grow" x="222" y="36" width="52" height="12" rx="6" fill="#fb7185"/><rect class="grow" style="animation-delay:-1s" x="222" y="70" width="74" height="12" rx="6" fill="#8b5cf6"/><rect class="grow" style="animation-delay:-2s" x="222" y="104" width="96" height="12" rx="6" fill="#a3e635"/>
+      </svg></div>
+      <div class="body"><h3>IndicSent-M</h3>
+        <p>Sentiment analysis for Hinglish and English memes. MuRIL reads the text, ViT reads the image, and the app compares late and gated fusion, with attention maps and word attributions. A research project.</p>
+        <div class="tags"><span>MuRIL</span><span>ViT</span><span>PyTorch</span><span>Gradio</span></div>
+        <div class="go"><a href="https://dev-maegor.github.io/IndicSent-M/" target="_blank" rel="noopener">Project page ↗</a><a href="https://github.com/dev-maegor/IndicSent-M" target="_blank" rel="noopener">Code ↗</a></div></div>
+    </article>
+
+    <article class="card proj" data-t="ml vision" style="--c:var(--lime)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M95 118C90 50 160 20 250 30C245 105 180 140 95 118Z" fill="#16a34a"/>
+        <path d="M80 130C130 105 175 75 232 43M140 100l-4-38M172 79l40 14M160 88l-6-40" stroke="#bbf7d0" stroke-width="2.5" fill="none"/>
+        <g class="scan"><rect x="70" y="24" width="200" height="3" fill="#a3e635"/></g>
+      </svg></div>
+      <div class="body"><h3>LeafLens AI</h3>
+        <p>Identifies Indian plants and trees from leaf photos with a fine-tuned MobileNetV2, then shares their uses, medicinal value and ecological significance.</p>
+        <div class="tags"><span>PyTorch</span><span>MobileNetV2</span><span>Web app</span></div>
+        <div class="go"><a href="https://github.com/dev-maegor/LeafLens" target="_blank" rel="noopener">Code ↗</a></div></div>
+    </article>
+
+    <article class="card proj" data-t="ml" style="--c:var(--amber)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path class="dash" d="M80 45L170 75L260 45M80 110L170 75L260 110" stroke="#fbbf24" stroke-width="2.5" fill="none"/>
+        <g fill="#8b5cf6"><circle cx="80" cy="45" r="18"/><circle cx="80" cy="110" r="18"/><circle cx="260" cy="45" r="18"/><circle cx="260" cy="110" r="18"/></g><circle class="pulse" cx="170" cy="75" r="25" fill="#ff4ecd"/>
+      </svg></div>
+      <div class="body"><h3>Amazon ML Challenge 2026</h3>
+        <p>Business entity resolution across three noisy data sources. Moved from a LightGBM classifier to a strict, chunked matching heuristic after it over-merged records from an unseen country.</p>
+        <div class="tags"><span>Python</span><span>Entity resolution</span><span>Hackathon</span></div>
+        <div class="go"><a href="https://github.com/dev-maegor/Amazon-ML-Hackathon" target="_blank" rel="noopener">Code ↗</a></div></div>
+    </article>
+
+    <article class="card proj" data-t="ml" style="--c:var(--cyan)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="25" y="25" width="105" height="100" rx="12" fill="#2a2d5c"/>
+        <g fill="#a9adcf"><rect x="40" y="43" width="75" height="7" rx="3"/><rect x="40" y="58" width="60" height="7" rx="3"/><rect x="40" y="73" width="68" height="7" rx="3"/><rect x="40" y="88" width="48" height="7" rx="3"/></g>
+        <path class="dash" d="M130 75H210" stroke="#22d3ee" stroke-width="3" fill="none"/>
+        <circle cx="220" cy="75" r="24" fill="#8b5cf6"/><circle class="pulse" cx="220" cy="75" r="12" fill="#ff4ecd"/>
+        <g fill="#dfe2ff" font-family="monospace" font-size="11"><text x="250" y="62">Answer</text><text x="250" y="78">with</text><text x="250" y="94">sources</text></g>
+      </svg></div>
+      <div class="body"><h3>Document Q&amp;A System</h3>
+        <p>Completed an extractive document question-answering application for PDF, DOCX and TXT files using Sentence-BERT retrieval, FAISS and a fine-tuned BERT reader.</p>
+        <div class="tags"><span>Completed</span><span>NLP</span><span>FAISS</span><span>BERT</span><span>PyTorch</span></div>
+        <div class="go"><a href="https://github.com/dev-maegor/Document-Q-A-System" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="card proj" data-t="ml" style="--c:var(--pink)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="28" y="26" width="108" height="98" rx="12" fill="#2a2d5c"/>
+        <g fill="#dfe2ff"><rect x="42" y="44" width="80" height="7" rx="3"/><rect x="42" y="60" width="55" height="7" rx="3"/><rect x="42" y="76" width="68" height="7" rx="3"/><rect x="42" y="92" width="44" height="7" rx="3"/></g>
+        <path class="dash" d="M136 74H212" stroke="#ff4ecd" stroke-width="3" fill="none"/>
+        <circle cx="236" cy="74" r="28" fill="#8b5cf6"/><path d="M225 74l8 8 14-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg></div>
+      <div class="body"><h3>ExamForge</h3>
+        <p>AI-powered Streamlit application that turns PDF and TXT study material into MCQ, true/false and short-answer exam questions with answers and difficulty scoring.</p>
+        <div class="tags"><span>Generative AI</span><span>Gemini</span><span>Python</span><span>Streamlit</span></div>
+        <div class="go"><a href="https://examforge.streamlit.app/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/dev-maegor/Exam-Forge" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="card proj" data-t="ml" style="--c:var(--lime)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="#a3e635" stroke-width="3"><rect x="24" y="48" width="68" height="54" rx="8"/><rect x="136" y="24" width="68" height="54" rx="8"/><rect x="248" y="48" width="68" height="54" rx="8"/></g>
+        <path class="dash" d="M92 75H136M204 51H248" stroke="#22d3ee" stroke-width="3"/>
+        <circle class="pulse" cx="170" cy="51" r="12" fill="#fbbf24"/>
+      </svg></div>
+      <div class="body"><h3>Auto-Rickshaw Fare MLOps</h3>
+        <p>End-to-end MLOps mini project for Surat fare prediction, covering DVC data versioning, MLflow experiments, FastAPI serving, Docker, CI and drift monitoring.</p>
+        <div class="tags"><span>MLOps</span><span>DVC</span><span>MLflow</span><span>FastAPI</span><span>Docker</span></div>
+        <div class="go"><a href="https://github.com/dev-maegor/MLOps_MP-258" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="card proj" data-t="web" style="--c:var(--cyan)">
+      <div class="art"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="82" cy="75" r="24" fill="#204c5e" stroke="#22d3ee" stroke-width="4"/>
+        <circle cx="258" cy="75" r="24" fill="#543f08" stroke="#fbbf24" stroke-width="4"/><circle cx="258" cy="75" r="16" fill="none" stroke="#fff" stroke-width="2"/>
+        <path class="dash" d="M106 75H234" stroke="#e6eae4" stroke-width="3" fill="none"/><path d="m224 65 12 10-12 10" fill="#e6eae4"/>
+        <path d="M82 51C66 18 28 30 44 56" fill="none" stroke="#22d3ee" stroke-width="3"/><path d="m40 48 7 10 8-8" fill="#22d3ee"/>
+      </svg></div>
+      <div class="body"><h3>Automata Simulator</h3>
+        <p>Interactive DFA, NFA and epsilon-NFA simulator with state diagrams, regex construction, step-by-step execution, minimization and visual tracing.</p>
+        <div class="tags"><span>JavaScript</span><span>SVG</span><span>Theory of Computation</span></div>
+        <div class="go"><a href="https://dev-maegor.github.io/Automata-Simulator/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/dev-maegor/Automata-Simulator" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="wip">
+    <div class="card rv"><h3>Currently working on RAG</h3><p class="sub" style="margin:8px 0 0">Building stronger retrieval pipelines with embeddings, reranking and grounded generation.</p></div>
+    <div class="card rv"><h3>Currently working on end-to-end ML pipelines</h3><p class="sub" style="margin:8px 0 0">Connecting data ingestion, validation, training, experiment tracking and deployment into reproducible workflows.</p></div>
   </div>
 </section>
 
 <section id="skills">
-  <h2>Skills</h2>
-  <p class="sub">What I use in the projects above.</p>
-  <div class="skills">
-    <div><h3>Machine learning</h3><ul><li>Python</li><li>CatBoost, LSTM and GRU experiments</li><li>Jupyter notebooks</li><li>Data preprocessing and model training</li></ul></div>
-    <div><h3>Web</h3><ul><li>HTML, CSS, JavaScript</li><li>React and Vite</li><li>Responsive and bilingual interfaces</li><li>GitHub Pages and Actions</li></ul></div>
-    <div><h3>Tools</h3><ul><li>Git and GitHub</li><li>Static dashboards from CSV data</li><li>Browser themes</li></ul></div>
+  <h2 class="rv">My <span class="grad">toolbox</span></h2>
+  <p class="sub rv">What I work with.</p>
+  <div class="skills" id="skillgrid"></div>
+</section>
+
+<section id="journey">
+  <h2 class="rv">The <span class="grad">journey</span></h2>
+  <p class="sub rv">Where I study and what I've completed.</p>
+  <div class="timeline">
+    <div class="card item rv"><small>2024 to 2028</small><h3>B.Tech, Computer Science and Engineering</h3><p>Bennett University, Greater Noida. Coursework: Data Structures and Algorithms, Python, Artificial Intelligence, Machine Learning.</p></div>
+    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Crowdsense-Ai" target="_blank" rel="noopener">CrowdSense AI ↗</a></h3><p>Real-time crowd monitoring and anomaly detection using YOLO, computer vision, people counting and heatmap generation.</p></div>
+    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Dynamic-eta-prediction-for-Trains" target="_blank" rel="noopener">Train ETA Prediction ↗</a></h3><p>Station-by-station train delay prediction using CatBoost and time-based features.</p></div>
+    <div class="card item rv"><small>Research Project</small><h3><a href="https://github.com/dev-maegor/IndicSent-M" target="_blank" rel="noopener">IndicSent-M ↗</a></h3><p>Multimodal sentiment analysis for Indian languages using text and image representations.</p></div>
+    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/LeafLens" target="_blank" rel="noopener">LeafLens AI ↗</a></h3><p>Indian plant and tree recognition from leaf images using MobileNetV2 and PyTorch.</p></div>
+    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Amazon-ML-Hackathon" target="_blank" rel="noopener">Amazon ML Challenge 2026 ↗</a></h3><p>End-to-end entity resolution pipeline for noisy product data.</p></div>
+    <div class="card item rv"><small>Completed</small><h3><a href="https://github.com/dev-maegor/Document-Q-A-System" target="_blank" rel="noopener">Document Q&amp;A System ↗</a></h3><p>Extractive document question answering with Sentence-BERT, FAISS and a fine-tuned BERT reader.</p></div>
+    <div class="card item rv"><small>GenAI Project</small><h3><a href="https://github.com/dev-maegor/Exam-Forge" target="_blank" rel="noopener">ExamForge ↗</a></h3><p>AI-powered exam question generation from PDF and TXT study material.</p></div>
+    <div class="card item rv"><small>MLOps Project</small><h3><a href="https://github.com/dev-maegor/MLOps_MP-258" target="_blank" rel="noopener">Auto-Rickshaw Fare MLOps ↗</a></h3><p>End-to-end MLOps pipeline with DVC, MLflow, FastAPI, Docker, CI and drift monitoring.</p></div>
+    <div class="card item rv"><small>Computer Science Project</small><h3><a href="https://github.com/dev-maegor/Automata-Simulator" target="_blank" rel="noopener">Automata Simulator ↗</a></h3><p>Interactive DFA, NFA and epsilon-NFA visualizer with regex construction, minimization and step-by-step execution tracing.</p></div>
+    <div class="card item rv"><small>Now</small><h3>RAG and end-to-end ML pipelines</h3><p>Working on retrieval pipelines, embeddings, reranking and reproducible workflows spanning data to deployment.</p></div>
+  </div>
+  <div class="cert-wrap rv">
+    <h3 class="cert-title">Certifications</h3>
+    <div class="certs">
+      <div class="card cert" style="--c:var(--cyan)"><b>IBM</b>Machine Learning with Python</div>
+      <div class="card cert" style="--c:var(--violet)"><b>IBM</b>Deep Learning and Keras</div>
+      <div class="card cert" style="--c:var(--pink)"><b>IBM</b>Generative AI and LLMs</div>
+      <div class="card cert" style="--c:var(--lime)"><b>IBM</b>RAG and Agentic AI</div>
+      <div class="card cert" style="--c:var(--cyan)"><b>INFOSYS</b>Natural Language Processing Using Python</div>
+      <div class="card cert" style="--c:var(--amber)"><b>AWS</b>AWS Academy Graduate - Generative AI Foundations</div>
+      <div class="card cert" style="--c:var(--violet)"><b>IBM</b>Introduction to Deep Learning and Neural Networks with Keras</div>
+      <div class="card cert" style="--c:var(--amber)"><b>GOOGLE</b>Advanced Data Analytics</div>
+    </div>
   </div>
 </section>
 
-<section id="about">
-  <h2>About</h2>
-  <p class="sub">Education</p>
-  <div class="tl"><h3>[Degree and course]</h3><p>[College or university], [start year] to [expected year]</p></div>
-  <p class="sub" style="margin-top:28px">Hackathons</p>
-  <div class="tl"><h3>Amazon ML Hackathon and SIH26028</h3><p>Worked on ETA prediction and ML pipeline problems; both projects are on GitHub.</p></div>
+<section id="contact" style="padding:0">
+  <div class="card contact rv">
+    <h2>Let's <span class="grad">build something</span></h2>
+    <p class="sub" style="margin:12px auto 0">Open to a chat about internships, ML projects and collaborations.</p>
+    <div class="btns">
+      <a class="btn main contact-action primary" href="mailto:dishubhsinghyt@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Email me
+      </a>
+      <button class="btn contact-action" id="copy" type="button" style="font:600 16px Inter,sans-serif;color:var(--text);cursor:pointer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+        <span id="copy-label">Copy email</span>
+      </button>
+      <a class="btn contact-action" href="https://www.linkedin.com/in/dishubh/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.4 7.8A2.4 2.4 0 1 0 5.4 3a2.4 2.4 0 0 0 0 4.8ZM3.4 9.4h4v11.2h-4V9.4Zm6.7 0h3.8v1.5h.1c.5-1 1.8-2.1 3.7-2.1 4 0 4.7 2.6 4.7 6v5.8h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7v5.3h-4V9.4Z"/></svg>
+        LinkedIn
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a class="btn contact-action" href="https://github.com/dev-maegor" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.9c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.3c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        GitHub
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a class="btn contact-action" href="https://leetcode.com/u/AwcYSmONb7/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13.5 5.5 9.2 9.8a3.2 3.2 0 0 0 0 4.4l4.3 4.3"/><path d="M8.5 19.5h6"/><path d="m16 7 3 3-3 3"/></svg>
+        LeetCode
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </div>
 </section>
 </main>
 
-<footer id="contact">
-  <div>Open to internships and projects.<br>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></div>
-  <div><a href="https://github.com/Maegortargaryn">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/your-handle">LinkedIn</a></div>
-</footer>
-</div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Edit your skills here
+const skills=[
+ ['Languages','--cyan','Python|C++|Java|JavaScript|HTML / CSS'],
+ ['Machine learning','--violet','Regression|Classification|Clustering|Feature engineering|Model tuning|scikit-learn|NumPy|Pandas'],
+ ['Deep learning','--pink','Neural networks|CNNs|Keras|TensorFlow|PyTorch'],
+ ['Computer vision','--lime','OpenCV|YOLO|Image segmentation|Object detection|Image classification'],
+ ['NLP and GenAI','--coral','Embeddings|Transformers|LLMs|Prompt engineering|Hugging Face'],
+ ['RAG and agentic AI','--amber','FAISS|ChromaDB|LangChain|LlamaIndex|Retrieval pipelines'],
+ ['MLOps','--lime','Git / GitHub|Docker|MLflow|FastAPI|CI/CD|Model versioning'],
+ ['Data','--cyan','Matplotlib|Exploratory analysis|Data analytics'],
+ ['Deployment','--violet','FastAPI|Gradio|GitHub Pages|REST / HTTP']];
+$('#skillgrid').innerHTML=skills.map(([t,c,l])=>`<div class="card skill rv" style="--c:var(${c})"><h3>${t}</h3><div class="tags">${l.split('|').map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+const words='Python|PyTorch|TensorFlow|YOLOv8|OpenCV|CatBoost|Hugging Face|LangChain|FAISS|Docker|FastAPI|MLflow|JavaScript'.split('|').map(w=>`<span>${w}</span>`).join('');
+$('#marq').innerHTML=words+words;
+
+// typing
+const roles=['Machine learning developer','Computer vision engineer','Exploring NLP and RAG','Building applied ML systems'];
+if(!calm){let r=0,i=0,del=false;const el=$('#type');(function t(){const w=roles[r];i+=del?-1:1;el.textContent=w.slice(0,i);let d=del?32:70;
+ if(!del&&i===w.length){del=true;d=1500}else if(del&&i===0){del=false;r=(r+1)%roles.length;d=300}setTimeout(t,d)})();}
+
+// reveal and counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});
+$$('.rv').forEach(e=>io.observe(e));
+
+// scroll bar and active link
+const links=$$('.links a');
+function scroll(){const h=document.documentElement;$('#bar').style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`;
+ let cur='';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur='#'+s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===cur))}
+addEventListener('scroll',scroll,{passive:true});scroll();
+
+// menu, theme, filters, copy
+const nav=$('nav'),menu=$('#menu');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));links.forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+const root=document.documentElement;
+try{if(localStorage.getItem('theme')==='light')root.classList.add('light')}catch(e){}
+$('#theme').onclick=()=>{const l=root.classList.toggle('light');try{localStorage.setItem('theme',l?'light':'dark')}catch(e){}};
+$$('#filters button').forEach(b=>b.onclick=()=>{$$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ $$('.proj').forEach(p=>p.hidden=b.dataset.f!=='all'&&!p.dataset.t.split(' ').includes(b.dataset.f))});
+$('#copy').onclick=async()=>{const label=$('#copy-label');try{await navigator.clipboard.writeText('dishubhsinghyt@gmail.com');label.textContent='Copied!'}catch(_){label.textContent='Email shown'}setTimeout(()=>label.textContent='Copy email',2500)};
+
+// tilt and cursor glow (mouse only)
+if(!calm&&matchMedia('(pointer: fine)').matches){
+ $$('.proj').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*6}deg) rotateY(${x*6}deg) translateY(-6px)`};c.onpointerleave=()=>c.style.transform=''});
+ addEventListener('pointermove',e=>{const g=$('#glow');g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'});
+}
+
+// particle network
+const cv=$('#net'),cx=cv.getContext('2d'),cols=['#22d3ee','#8b5cf6','#ff4ecd','#fbbf24','#a3e635'];let W,H,P=[],m={x:-999,y:-999};
+function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ P=Array.from({length:Math.min(80,W/17|0)},(_,i)=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,c:cols[i%5]}))}
+function draw(){cx.clearRect(0,0,W,H);P.forEach((p,i)=>{if(!calm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+ cx.globalAlpha=.8;cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,2,0,7);cx.fill();
+ for(const q of P.slice(i+1).concat(m)){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<125){cx.globalAlpha=(1-d/125)*.35;cx.strokeStyle=p.c;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}});
+ if(!calm)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(calm)draw()});addEventListener('pointermove',e=>m={x:e.clientX,y:e.clientY});size();draw();
+})();
+</script>
 </body>
 </html>

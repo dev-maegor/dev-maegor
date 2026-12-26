@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Dishubh Singh: machine learning, computer vision, NLP and browser extensions">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".35" stop-color="#8b5cf6"/><stop offset=".7" stop-color="#ff4ecd"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<filter id="b" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="45"/></filter>
+<clipPath id="c"><rect width="1000" height="300" rx="22"/></clipPath>
+</defs>
+<style>
+.f{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.blob{animation:d 9s ease-in-out infinite alternate}
+@keyframes d{to{transform:translate(90px,30px)}}
+.l{stroke-dasharray:6 10;animation:m 1.5s linear infinite}
+@keyframes m{to{stroke-dashoffset:-32}}
+.n{animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.25}}
+.r{opacity:0;animation:r 12s infinite}
+@keyframes r{0%,2%{opacity:0}5%,22%{opacity:1}25%,100%{opacity:0}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="300" fill="#090a1f"/>
+<g filter="url(#b)" opacity=".55"><circle class="blob" cx="100" cy="40" r="100" fill="#8b5cf6"/><circle class="blob" style="animation-delay:-3s" cx="750" cy="280" r="110" fill="#ff4ecd"/><circle class="blob" style="animation-delay:-6s" cx="520" cy="0" r="70" fill="#22d3ee"/></g>
+<path class="l" fill="none" stroke="#8b8fd0" stroke-width="1.5" d="M740 80L830 55M740 80L830 150M740 150L830 55M740 150L830 150M740 150L830 245M740 220L830 150M740 220L830 245M830 55L920 115M830 150L920 115M830 150L920 190M830 245L920 190"/>
+<g class="n"><circle cx="740" cy="80" r="13" fill="#22d3ee"/><circle cx="830" cy="150" r="13" fill="#ff4ecd"/><circle cx="920" cy="190" r="13" fill="#a3e635"/><circle cx="740" cy="220" r="13" fill="#fbbf24"/></g>
+<g class="n" style="animation-delay:-1.2s"><circle cx="740" cy="150" r="13" fill="#8b5cf6"/><circle cx="830" cy="55" r="13" fill="#fbbf24"/><circle cx="830" cy="245" r="13" fill="#22d3ee"/><circle cx="920" cy="115" r="13" fill="#ff4ecd"/></g>
+<text class="f" x="60" y="92" font-size="24" fill="#a9adcf">Hi, I'm</text>
+<text class="f" x="57" y="160" font-size="66" font-weight="800" fill="url(#g)">Dishubh Singh</text>
+<g class="f" font-size="25" fill="#f1f2ff">
+<text class="r" x="60" y="208">Machine learning developer</text>
+<text class="r" style="animation-delay:3s" x="60" y="208">Computer vision projects</text>
+<text class="r" style="animation-delay:6s" x="60" y="208">Two extensions on the Edge store</text>
+<text class="r" style="animation-delay:9s" x="60" y="208">Exploring NLP, RAG and MLOps</text>
+</g>
+<text class="f" x="60" y="250" font-size="17" fill="#a9adcf">B.Tech CSE · Bennett University · 2028</text>
+</g>
+</svg>
