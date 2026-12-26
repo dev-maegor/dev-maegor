@@ -113,29 +113,34 @@ pre i{font-style:normal;color:#ff7ed9}pre u{text-decoration:none;color:#a3e635}
 .skill .tags span{font-size:12.5px;padding:6px 11px;transition:transform .2s}
 .skill .tags span:hover{transform:translateY(-3px) rotate(-2deg)}
 .timeline{position:relative;padding-left:44px;margin-top:28px}
-.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;border-radius:3px;background:linear-gradient(var(--cyan),var(--violet),var(--pink))}
+.timeline::before{content:"";position:absolute;left:10.5px;top:6px;bottom:6px;width:3px;border-radius:3px;background:linear-gradient(var(--pink),var(--cyan));transform:translateX(-50%)}
 .item{position:relative;padding:16px 20px;margin-bottom:14px}
 .item h3{font-size:20px;margin:4px 0 6px}
 .item p{font-size:15px;line-height:1.55}
-.item::before{content:"";position:absolute;left:-40px;top:50%;width:13px;height:13px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 6px color-mix(in srgb,var(--pink) 22%,transparent);transform:translateY(-50%)}
+.item::before{content:"";position:absolute;left:-40px;top:50%;width:13px;height:13px;border-radius:50%;background:var(--dot,var(--pink));box-shadow:0 0 0 6px color-mix(in srgb,var(--dot,var(--pink)) 22%,transparent);transform:translateY(-50%)}
 .item small{font:600 14px "JetBrains Mono",monospace;color:var(--cyan)}
 .item p{color:var(--mute)}
-.cert-wrap{margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(135deg,color-mix(in srgb,var(--violet) 12%,transparent),color-mix(in srgb,var(--pink) 8%,transparent));box-shadow:0 22px 60px rgba(139,92,246,.12)}
-.cert-title{margin:0 0 20px;font-size:30px}
-.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.cert-wrap{margin-top:40px}
+.cert-title{margin:0 0 18px;font-size:clamp(32px,5vw,50px);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.12;letter-spacing:-.02em}
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .cert{padding:24px;min-height:120px;display:flex;flex-direction:column;justify-content:center;transition:transform .3s,border-color .3s,box-shadow .3s}
-.cert:nth-child(odd){border-color:color-mix(in srgb,var(--c) 55%,var(--line))}
-.cert:nth-child(even){background:color-mix(in srgb,var(--c) 8%,var(--card))}
+.cert:nth-child(odd){border-color:color-mix(in srgb,var(--c) 55%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--c) 10%,var(--card)),var(--card))}
+.cert:nth-child(even){border-color:color-mix(in srgb,var(--c) 35%,var(--line));background:color-mix(in srgb,var(--c) 6%,var(--card))}
 .cert:hover{transform:translateY(-7px) rotate(-1deg)}
 .cert b{display:block;font:700 13px "JetBrains Mono",monospace;color:var(--c);margin-bottom:8px}
-.contact{text-align:center;padding:38px 24px;margin:64px 0 28px;position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--violet) 35%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--cyan) 7%,var(--card)),color-mix(in srgb,var(--pink) 8%,var(--card)))}
-.contact::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-100px;top:-130px;background:var(--pink);filter:blur(80px);opacity:.16}
-.contact h2{position:relative;font-size:clamp(30px,4.5vw,42px)}
-.contact .sub{position:relative}
-.contact .btns{justify-content:center;margin-top:18px;position:relative}
-.contact-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:138px;padding:10px 14px}
+.contact{text-align:center;padding:44px 30px;margin:64px 0 28px;position:relative;overflow:hidden;border:0;background:none;box-shadow:none}
+.contact-eyebrow{position:relative;display:inline-flex;align-items:center;gap:8px;margin-bottom:12px;color:var(--cyan);font:600 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.12em}
+.contact-eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px color-mix(in srgb,var(--lime) 70%,transparent)}
+.contact h2{position:relative;font-size:clamp(34px,5vw,48px)}
+.contact .sub{position:relative;margin:14px auto 0!important;max-width:600px}
+.contact-address{position:relative;margin:14px auto 0;color:var(--mute);font:500 14px "JetBrains Mono",monospace}
+.contact .btns{justify-content:center;margin-top:22px;position:relative}
+.contact-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:0;padding:8px 10px;border:0;background:none;box-shadow:none;border-radius:0}
 .contact-action svg{width:18px;height:18px;flex:none}
 .contact-action.primary{color:#fff}
+.site-credit{text-align:center;color:var(--mute);padding:18px 22px 36px;font-size:14px}
+.site-credit a{color:var(--text);font-weight:600;transition:color .25s}
+.site-credit a:hover{color:var(--cyan)}
 .js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
 .js .rv.in{opacity:1;transform:none}
 #glow{position:fixed;width:360px;height:360px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%);translate:-50% -50%;left:-400px;top:-400px}
@@ -146,7 +151,9 @@ pre i{font-style:normal;color:#ff7ed9}pre u{text-decoration:none;color:#a3e635}
 nav.open .links{position:absolute;top:66px;left:0;right:0;flex-direction:column;padding:14px;background:var(--bg);border-bottom:1px solid var(--line)}
 nav.open .links a{display:block}
 .grid{grid-template-columns:1fr}
+.certs{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+@media(max-width:520px){.certs{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -353,20 +360,20 @@ nav.open .links a{display:block}
   <h2 class="rv">The <span class="grad">journey</span></h2>
   <p class="sub rv">Where I study and what I've completed.</p>
   <div class="timeline">
-    <div class="card item rv"><small>2024 to 2028</small><h3>B.Tech, Computer Science and Engineering</h3><p>Bennett University, Greater Noida. Coursework: Data Structures and Algorithms, Python, Artificial Intelligence, Machine Learning.</p></div>
-    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Crowdsense-Ai" target="_blank" rel="noopener">CrowdSense AI ↗</a></h3><p>Real-time crowd monitoring and anomaly detection using YOLO, computer vision, people counting and heatmap generation.</p></div>
-    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Dynamic-eta-prediction-for-Trains" target="_blank" rel="noopener">Train ETA Prediction ↗</a></h3><p>Station-by-station train delay prediction using CatBoost and time-based features.</p></div>
-    <div class="card item rv"><small>Research Project</small><h3><a href="https://github.com/dev-maegor/IndicSent-M" target="_blank" rel="noopener">IndicSent-M ↗</a></h3><p>Multimodal sentiment analysis for Indian languages using text and image representations.</p></div>
-    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/LeafLens" target="_blank" rel="noopener">LeafLens AI ↗</a></h3><p>Indian plant and tree recognition from leaf images using MobileNetV2 and PyTorch.</p></div>
-    <div class="card item rv"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Amazon-ML-Hackathon" target="_blank" rel="noopener">Amazon ML Challenge 2026 ↗</a></h3><p>End-to-end entity resolution pipeline for noisy product data.</p></div>
-    <div class="card item rv"><small>Completed</small><h3><a href="https://github.com/dev-maegor/Document-Q-A-System" target="_blank" rel="noopener">Document Q&amp;A System ↗</a></h3><p>Extractive document question answering with Sentence-BERT, FAISS and a fine-tuned BERT reader.</p></div>
-    <div class="card item rv"><small>GenAI Project</small><h3><a href="https://github.com/dev-maegor/Exam-Forge" target="_blank" rel="noopener">ExamForge ↗</a></h3><p>AI-powered exam question generation from PDF and TXT study material.</p></div>
-    <div class="card item rv"><small>MLOps Project</small><h3><a href="https://github.com/dev-maegor/MLOps_MP-258" target="_blank" rel="noopener">Auto-Rickshaw Fare MLOps ↗</a></h3><p>End-to-end MLOps pipeline with DVC, MLflow, FastAPI, Docker, CI and drift monitoring.</p></div>
-    <div class="card item rv"><small>Computer Science Project</small><h3><a href="https://github.com/dev-maegor/Automata-Simulator" target="_blank" rel="noopener">Automata Simulator ↗</a></h3><p>Interactive DFA, NFA and epsilon-NFA visualizer with regex construction, minimization and step-by-step execution tracing.</p></div>
-    <div class="card item rv"><small>Now</small><h3>RAG and end-to-end ML pipelines</h3><p>Working on retrieval pipelines, embeddings, reranking and reproducible workflows spanning data to deployment.</p></div>
+    <div class="card item rv" style="--dot:#ff4ecd"><small>2024 to 2028</small><h3>B.Tech, Computer Science and Engineering</h3><p>Bennett University, Greater Noida. Coursework: Data Structures and Algorithms, Python, Artificial Intelligence, Machine Learning.</p></div>
+    <div class="card item rv" style="--dot:#fa54dc"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Crowdsense-Ai" target="_blank" rel="noopener">CrowdSense AI ↗</a></h3><p>Real-time crowd monitoring and anomaly detection using YOLO, computer vision, people counting and heatmap generation.</p></div>
+    <div class="card item rv" style="--dot:#ed61e2"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Dynamic-eta-prediction-for-Trains" target="_blank" rel="noopener">Train ETA Prediction ↗</a></h3><p>Station-by-station train delay prediction using CatBoost and time-based features.</p></div>
+    <div class="card item rv" style="--dot:#da70e7"><small>Research Project</small><h3><a href="https://github.com/dev-maegor/IndicSent-M" target="_blank" rel="noopener">IndicSent-M ↗</a></h3><p>Multimodal sentiment analysis for Indian languages using text and image representations.</p></div>
+    <div class="card item rv" style="--dot:#bd7beb"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/LeafLens" target="_blank" rel="noopener">LeafLens AI ↗</a></h3><p>Indian plant and tree recognition from leaf images using MobileNetV2 and PyTorch.</p></div>
+    <div class="card item rv" style="--dot:#9a8aef"><small>ML Project</small><h3><a href="https://github.com/dev-maegor/Amazon-ML-Hackathon" target="_blank" rel="noopener">Amazon ML Challenge 2026 ↗</a></h3><p>End-to-end entity resolution pipeline for noisy product data.</p></div>
+    <div class="card item rv" style="--dot:#7e9bf0"><small>Completed</small><h3><a href="https://github.com/dev-maegor/Document-Q-A-System" target="_blank" rel="noopener">Document Q&amp;A System ↗</a></h3><p>Extractive document question answering with Sentence-BERT, FAISS and a fine-tuned BERT reader.</p></div>
+    <div class="card item rv" style="--dot:#64aaf0"><small>GenAI Project</small><h3><a href="https://github.com/dev-maegor/Exam-Forge" target="_blank" rel="noopener">ExamForge ↗</a></h3><p>AI-powered exam question generation from PDF and TXT study material.</p></div>
+    <div class="card item rv" style="--dot:#4eb8ef"><small>MLOps Project</small><h3><a href="https://github.com/dev-maegor/MLOps_MP-258" target="_blank" rel="noopener">Auto-Rickshaw Fare MLOps ↗</a></h3><p>End-to-end MLOps pipeline with DVC, MLflow, FastAPI, Docker, CI and drift monitoring.</p></div>
+    <div class="card item rv" style="--dot:#37c6ee"><small>Computer Science Project</small><h3><a href="https://github.com/dev-maegor/Automata-Simulator" target="_blank" rel="noopener">Automata Simulator ↗</a></h3><p>Interactive DFA, NFA and epsilon-NFA visualizer with regex construction, minimization and step-by-step execution tracing.</p></div>
+    <div class="card item rv" style="--dot:#22d3ee"><small>Now</small><h3>RAG and end-to-end ML pipelines</h3><p>Working on retrieval pipelines, embeddings, reranking and reproducible workflows spanning data to deployment.</p></div>
   </div>
   <div class="cert-wrap rv">
-    <h3 class="cert-title">Certifications</h3>
+    <h3 class="cert-title">My <span class="grad">certifications</span></h3>
     <div class="certs">
       <div class="card cert" style="--c:var(--cyan)"><b>IBM</b>Machine Learning with Python</div>
       <div class="card cert" style="--c:var(--violet)"><b>IBM</b>Deep Learning and Keras</div>
@@ -382,16 +389,14 @@ nav.open .links a{display:block}
 
 <section id="contact" style="padding:0">
   <div class="card contact rv">
+    <span class="contact-eyebrow">Available for opportunities</span>
     <h2>Let's <span class="grad">build something</span></h2>
-    <p class="sub" style="margin:12px auto 0">Open to a chat about internships, ML projects and collaborations.</p>
+    <p class="sub">Interested in machine learning, research, internships or a project collaboration? Let’s connect.</p>
+    <p class="contact-address">dishubhsinghyt@gmail.com</p>
     <div class="btns">
-      <a class="btn main contact-action primary" href="mailto:dishubhsinghyt@gmail.com">
+      <button class="btn main contact-action primary" id="email-copy" type="button" style="font:600 16px Inter,sans-serif;cursor:pointer">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        Email me
-      </a>
-      <button class="btn contact-action" id="copy" type="button" style="font:600 16px Inter,sans-serif;color:var(--text);cursor:pointer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
-        <span id="copy-label">Copy email</span>
+        <span id="email-label">Email me</span>
       </button>
       <a class="btn contact-action" href="https://www.linkedin.com/in/dishubh/" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.4 7.8A2.4 2.4 0 1 0 5.4 3a2.4 2.4 0 0 0 0 4.8ZM3.4 9.4h4v11.2h-4V9.4Zm6.7 0h3.8v1.5h.1c.5-1 1.8-2.1 3.7-2.1 4 0 4.7 2.6 4.7 6v5.8h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7v5.3h-4V9.4Z"/></svg>
@@ -412,6 +417,7 @@ nav.open .links a{display:block}
   </div>
 </section>
 </main>
+<p class="site-credit">Made with <span aria-label="love">❤️</span> by <a href="https://github.com/dev-maegor" target="_blank" rel="noopener">dishubh singh</a></p>
 
 <script>
 (()=>{
@@ -456,7 +462,7 @@ try{if(localStorage.getItem('theme')==='light')root.classList.add('light')}catch
 $('#theme').onclick=()=>{const l=root.classList.toggle('light');try{localStorage.setItem('theme',l?'light':'dark')}catch(e){}};
 $$('#filters button').forEach(b=>b.onclick=()=>{$$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
  $$('.proj').forEach(p=>p.hidden=b.dataset.f!=='all'&&!p.dataset.t.split(' ').includes(b.dataset.f))});
-$('#copy').onclick=async()=>{const label=$('#copy-label');try{await navigator.clipboard.writeText('dishubhsinghyt@gmail.com');label.textContent='Copied!'}catch(_){label.textContent='Email shown'}setTimeout(()=>label.textContent='Copy email',2500)};
+$('#email-copy').onclick=async()=>{const label=$('#email-label');try{await navigator.clipboard.writeText('dishubhsinghyt@gmail.com');label.textContent='Email copied'}catch(_){label.textContent='dishubhsinghyt@gmail.com'}setTimeout(()=>label.textContent='Email me',2500)};
 
 // tilt and cursor glow (mouse only)
 if(!calm&&matchMedia('(pointer: fine)').matches){
